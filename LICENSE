@@ -1,0 +1,12 @@
+Copyright (c) 2026 Lumelle. All rights reserved.
+
+This software and its binaries are proprietary. You may download and install
+the official release APKs for personal use. You may not copy, modify, reverse
+engineer, decompile, redistribute, sell, or publish this software or any part
+of it without prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Third-party components included in the app remain under their own licenses
+(for example AndroidX Media3, Apache License 2.0; FFmpeg decoder, LGPL;
+Wiktionary content, CC BY-SA 4.0). Their notices are shown inside the app.
