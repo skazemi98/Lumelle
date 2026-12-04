@@ -2,16 +2,17 @@
 
 A music player for Android that helps you learn languages through the songs you already love. It plays your own music files, shows synced lyrics, translates the line being sung, and sounds great on any headphones.
 
-**Latest release: 1.29.4** (December 1, 2026) · [Download](../../releases/latest)
+**Latest release: 1.32.1** (December 4, 2026) · [Download](../../releases/latest)
 
 ## Features
 
 - **Lyrics and translation.** Synced lyrics, with the translation of the sung line right under it. Learn mode turns songs into practice.
 - **Songs by language.** An on-device detector sorts your library by the language each song is sung in. Nothing leaves your phone.
-- **Lumelle Sound.** A 10-band equalizer with 15 presets, bass and treble, balance, mono, volume leveling, and a limiter so it never clips.
+- **Lumelle Sound.** A 10-band equalizer with 15 presets plus your own, bass and treble, balance, mono, volume leveling, and a limiter so it never clips.
 - **Now Playing.** Full-screen cover art in portrait and landscape, swipe the right edge for volume, and swipe the cover to skip.
 - **Themes.** Lumelle, Liquid Glass, Analog Luxury, Aurora, Daylight, Studio, Cinema, Deep Sea, Neon City and Chrome.
-- **Headphones.** Auto-play on connect, resume when reconnected, and a sound profile per headphone.
+- **Headphones and Cast.** Auto-play on connect, resume when reconnected, a sound profile per headphone, and Chromecast / Google Cast on phones with Google Play services.
+- **Your library, your way.** Edit tags and covers, four home-screen widgets, and wallpaper colours on Android 12 and newer.
 - **Profiles.** Follow friends, share favorites and listening, with private profile and hide-activity options.
 
 ## Install
@@ -25,17 +26,15 @@ A music player for Android that helps you learn languages through the songs you 
 
 Requires Android 8.0 or newer. Updates install over the previous version and keep your data. Every release since 1.17.0 is signed with the same key.
 
-## What's new in 1.29.4
+## What's new in 1.32.1
 
-A bug-fix release. Design and layout are unchanged.
+- **Fixed:** after editing a song's tags, the notification, lock screen, widgets and queue show the new title right away; Edit tags keeps what you typed when you turn the phone
+- **Faster casting:** starting to cast a long queue no longer freezes the app, and stopping casting is instant
+- **Smoother everywhere:** quicker search as you type, song lists that don't redraw on every play / pause, less work per play / pause for the widgets, and a quicker start
+- **Large fonts:** the Lumelle Sound card and the equalizer's numbers in Settings are no longer cut off at the largest font sizes
+- The design is unchanged, and it installs over 1.32.0 and keeps your data
 
-- Daily translation and pronunciation limits now show a clear message instead of failing silently
-- Your own lyrics, language corrections and skips stay with their songs when Android renumbers your music
-- A language correction made during re-indexing no longer disappears
-- Edit profile now explains why a language choice was refused
-- Smaller stability fixes
-
-See the [release notes](../../releases/tag/v1.29.4) for the full list.
+See the [release notes](../../releases/tag/v1.32.1) for the full list.
 
 ## Support
 
